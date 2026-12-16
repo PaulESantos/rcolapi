@@ -1,4 +1,4 @@
-# rcolapi: Client for the 'Catalogue of Life' and 'ChecklistBank'
+# rcolapi: Client for the Catalogue of Life and 'ChecklistBank'
 
 Access the Catalogue of Life (COL) through the 'ChecklistBank'
 application programming interface (API) <https://api.checklistbank.org>.
