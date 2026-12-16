@@ -1,5 +1,5 @@
 Package: rcolapi
-Title: Client for the 'Catalogue of Life' and 'ChecklistBank'
+Title: Client for the Catalogue of Life and 'ChecklistBank'
 Version: 0.0.2
 Authors@R: c(
     person("Paul Efren", "Santos Andrade", email = "paulefrens@gmail.com", role = c("aut", "cre", "cph"),

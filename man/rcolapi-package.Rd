@@ -4,7 +4,7 @@
 \name{rcolapi-package}
 \alias{rcolapi}
 \alias{rcolapi-package}
-\title{rcolapi: Client for the 'Catalogue of Life' and 'ChecklistBank'}
+\title{rcolapi: Client for the Catalogue of Life and 'ChecklistBank'}
 \description{
 Access the Catalogue of Life (COL) through the 'ChecklistBank' application programming interface (API) \url{https://api.checklistbank.org}. Match scientific names against public datasets or COL releases and retrieve accepted names, synonyms, classifications and geographic distributions. Discover datasets and releases, navigate taxonomic trees and parse names and controlled values. Return tabular results with input provenance and per-row diagnostics for batch matching failures.
 }
